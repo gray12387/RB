@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+    --primary: 240 5.9% 10%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --ring: 240 5.9% 10%;
+    --radius: 0.625rem;
+
+    --bg-void: #050301;
+    --bg-surface: #0a0907;
+    --bg-elevated: #11100e;
+    --text-primary: #ede8e1;
+    --text-secondary: #9a9590;
+    --text-muted: #5a5652;
+    --accent-gold: #c9a96e;
+    --accent-gold-light: #e0c896;
+    --accent-gold-dark: #a0824f;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Cairo', sans-serif;
+    background-color: var(--bg-void);
+    color: var(--text-primary);
+    direction: rtl;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  * {
+    @apply border-border-subtle;
+  }
+
+  ::selection {
+    background-color: rgba(201, 169, 110, 0.25);
+    color: #ede8e1;
+  }
+}
+
+@layer components {
+  .section-padding {
+    padding-top: clamp(80px, 10vh, 120px);
+    padding-bottom: clamp(80px, 10vh, 120px);
+  }
+
+  .container-main {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: clamp(20px, 4vw, 48px);
+    padding-right: clamp(20px, 4vw, 48px);
+  }
+
+  .container-narrow {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: clamp(20px, 4vw, 48px);
+    padding-right: clamp(20px, 4vw, 48px);
+  }
+
+  .container-pricing {
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: clamp(20px, 4vw, 48px);
+    padding-right: clamp(20px, 4vw, 48px);
+  }
+
+  .text-shadow-glow {
+    text-shadow: 0 0 80px rgba(201, 169, 110, 0.12);
+  }
+
+  .glow-line {
+    width: 120px;
+    height: 2px;
+    background: #c9a96e;
+    box-shadow: 0 0 20px rgba(201, 169, 110, 0.12), 0 0 40px rgba(201, 169, 110, 0.12);
+  }
+}
